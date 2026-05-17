@@ -1,5 +1,5 @@
 import profile from "../assets/profile.jpeg";
-import resume from "../assets/resume.pdf";
+import resume from "../assets/Resume.pdf";
 
 import { motion } from "framer-motion";
 import { TypeAnimation } from "react-type-animation";
